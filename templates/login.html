@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Kirish - Kitob Do'koni{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-5">
+        <div class="card shadow-lg">
+            <div class="card-body p-5">
+                <h2 class="text-center mb-4">🔐 Tizimga kirish</h2>
+                <form method="POST" action="/login">
+                    <div class="mb-3">
+                        <label for="username" class="form-label">Foydalanuvchi nomi</label>
+                        <input type="text" class="form-control" id="username" name="username" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Parol</label>
+                        <input type="password" class="form-control" id="password" name="password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 py-2">Kirish</button>
+                </form>
+                <hr class="my-4">
+                <p class="text-center mb-0">
+                    Hisobingiz yo'qmi? 
+                    <a href="/register" class="text-decoration-none">Ro'yxatdan o'ting</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
